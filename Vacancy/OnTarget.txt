@@ -1,0 +1,31 @@
+OnTarget Labs is a leading international software product development and IT services company. We create next-generation of world-class product lines and provide comprehensive IT services worldwide.
+Ready to pivot from IT infrastructure to cybersecurity operations? Join our fully remote IT Services team as a SOC Analyst. We will provide the SOC training!
+Lots of opportunities for professional growth are offered.
+
+
+Responsibilities
+
+Review and investigate alerts
+Document cases
+Escalate incidents
+Hand over open issues
+
+Requirements
+
+High proficiency in English (both written and verbal)
+Bachelor’s degree in computer science, engineering, or a related field
+Hands-on experience in systems administration and network troubleshooting. Relevant backgrounds include IT infrastructure, network operations and technical support with responsibility for servers and networks.
+Practical knowledge of Windows servers, Active Directory, TCP/IP, DNS, VPNs and firewalls.
+Able to use system and network logs to troubleshoot problems and document findings clearly.
+Prior SOC experience and security certifications are optional.
+We offer
+
+Competitive compensation to be defined upon the interview results
+Full time REMOTE WORK
+Ключевые навыки
+Active Directory
+DNS
+VPN
+FIrewall
+SOC
+Английский — B2 — Средне-продвинутый
