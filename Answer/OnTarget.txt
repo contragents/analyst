@@ -1,0 +1,12 @@
+Hello,
+
+I am interested in the SOC Analyst position with OnTarget Labs. I have 15 years of experience in IT leadership and technical operations, including 13 years as CTO and co-founder of a telecommunications company. In that role, I was responsible for network infrastructure, technical support, server and connectivity operations, billing, monitoring, CRM and incident coordination across engineering, support and management teams. This has given me hands-on experience with network troubleshooting, system logs, TCP/IP, DNS, VPN, firewalls and network security principles.
+
+At present, I am also broadening my practical IT skill set through work as a PHP developer and as a systems analyst in an IT product company. I regularly investigate logs and legacy code, translate complex technical issues into clear cases and tasks, test implementations and document the outcome. I am accustomed to identifying root causes, escalating urgent problems, coordinating with technical teams and maintaining an accurate handover of open issues.
+
+I would be keen to build on this transferable experience through the SOC training offered by OnTarget Labs. I am ready to learn alert triage and investigation, incident documentation and escalation procedures, and to develop as a cybersecurity analyst within a remote, international team. I am a strong, organized communicator, comfortable working with both technical specialists and operational stakeholders, and can clearly document findings and outstanding actions.
+
+I believe my infrastructure background, disciplined approach to troubleshooting and willingness to develop SOC expertise would allow me to contribute quickly while continuing to grow. I would welcome the opportunity to discuss how my experience and motivation could support your IT Services team.
+
+Kind regards,
+Ilya Cherkasov
